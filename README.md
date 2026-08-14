@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Roshith P P 👋
 
-<!--
-**RICTUS216/RICTUS216** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Biotechnology (2nd Year) at Lovely Professional University (LPU)
 
-Here are some ideas to get you started:
+I'm passionate about Artificial Intelligence, Python programming, and biotechnology research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- Problem Solving
+- Biotechnology
+- Research
+
+## Achievements
+- 🐍 Introduction to Python (2026)
+- 🧬 BIOINNOVATE 2025 International Conference Participant
+- 💻 Board2Code Hackathon Participant
+
+## Currently Learning
+- Python
+- AI & Large Language Models
+- Git & GitHub
+
+📫 Email: roshith216@gmail.com
